@@ -1,7 +1,7 @@
 pipeline {
   agent any
   environment {
-    IMAGE_NAME = 'sample-node-app'
+    IMAGE_NAME = 'proj1-node-app'
     IMAGE_TAG  = 'v1.0'
   }
   stages {
