@@ -3,6 +3,7 @@ pipeline {
   environment {
     IMAGE_NAME = 'proj1-node-app'
     IMAGE_TAG  = 'v1.0'
+    DOCKER_HOST = 'tcp://host.docker.internal:2375'
   }
   stages {
     stage('Checkout') {
